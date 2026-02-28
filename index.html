@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>RX100 Thrill</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Arial', sans-serif;
+      background: linear-gradient(to right, #000000, #1a1a1a);
+      color: #fff;
+    }
+
+    header {
+      background: #ff0000;
+      padding: 20px;
+      text-align: center;
+      font-size: 2em;
+      font-weight: bold;
+      letter-spacing: 2px;
+    }
+
+    .hero {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      padding: 40px 20px;
+    }
+
+    .hero img {
+      max-width: 100%;
+      border: 5px solid #ff0000;
+      border-radius: 10px;
+      box-shadow: 0 0 30px #ff0000;
+    }
+
+    .hero h1 {
+      margin-top: 20px;
+      font-size: 2.5em;
+      text-transform: uppercase;
+      animation: pulse 2s infinite;
+    }
+
+    @keyframes pulse {
+      0% { color: #fff; }
+      50% { color: #ff0000; }
+      100% { color: #fff; }
+    }
+
+    .content {
+      padding: 20px;
+      line-height: 1.6;
+      text-align: center;
+    }
+
+    .button {
+      display: inline-block;
+      margin-top: 20px;
+      padding: 15px 30px;
+      background: #ff0000;
+      color: #fff;
+      text-decoration: none;
+      font-weight: bold;
+      border-radius: 5px;
+      transition: transform 0.3s ease;
+    }
+
+    .button:hover {
+      transform: scale(1.1);
+      background: #cc0000;
+    }
+
+    footer {
+      background: #111;
+      text-align: center;
+      padding: 15px;
+      font-size: 0.9em;
+      color: #aaa;
+    }
+
+    /* Mobile adjustments */
+    @media (max-width: 600px) {
+      .hero h1 {
+        font-size: 1.8em;
+      }
+      header {
+        font-size: 1.5em;
+      }
+    }
+  </style>
+</head>
+<body>
+  <header>RX100 – Feel the Thrill</header>
+
+  <section class="hero">
+    <img src="rx100.jpg" alt="RX100 Bike">
+    <h1>Unleash the Beast</h1>
+    <a href="#explore" class="button">Explore More</a>
+  </section>
+
+  <section id="explore" class="content">
+    <h2>The Legend</h2>
+    <p>
+      The RX100 is not just a motorcycle — it’s an emotion. With raw power, iconic design, 
+      and a thrilling ride, it has captured the hearts of millions. 
+      Experience speed, style, and adrenaline like never before.
+    </p>
+  </section>
+
+  <footer>
+    © 2026 RX100 Thrill Website. All rights reserved.
+  </footer>
+</body>
+</html>
